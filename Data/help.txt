@@ -1,0 +1,21 @@
+
+/?、/help  显示此帮助页面。
+
+/noscan  不扫描组件版本。
+
+/scan  始终扫描组件版本，即使索引文件已存在。
+
+/replace 0  替换到默认版本。
+也可以将“0”换成Content目录中的子目录索引编号。
+
+/reframe 0  仅将IE框架替换为默认版本。
+具体做法同上。
+
+/tool [target]  打开指定的便捷小工具。
+[target]可以替换为：
+
+inetcpl  备用的ie设置。
+ietoedge_remove  移除IEtoEdge。
+openie  用其他方法打开IE。
+openie2  用其他方法打开IE。(第二种)
+devtool  打开IE调试工具。即IEChooser
