@@ -1,0 +1,17 @@
+
+/tool [target]  打开指定的便捷小工具。
+[target]可以替换为：
+
+inetcpl  打开备用的IE控制面板。
+
+ietoedge_remove  执行移除IEtoEdge的脚本。
+
+openie  用其他方法打开IE。
+        在此方法中，后面加上网址可直接打开链接。
+        比如：IEManager /tool openie google.com
+
+openie2  用其他方法打开IE。(第二种)
+         具体做法同上。
+         注意：此方法会关闭 mshta。
+
+devtool  打开IE调试工具。即IEChooser
