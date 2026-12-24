@@ -1,1 +1,0 @@
-.htm|.html|.htt|.xht|.xhtml|.xml|.gif|.svg
